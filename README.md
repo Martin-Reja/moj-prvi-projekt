@@ -11,3 +11,4 @@ Moj najljubši hobi je fitnes/gym in rad jem
 ## Povezave 🔗
 - [Moj GitHub profil](https://github.com/Martin-Reja)
 - [Raziskujem GitHub Explore](https://github.com/explore)
+https://canva.link/aknbmmrl4ut7ftq
